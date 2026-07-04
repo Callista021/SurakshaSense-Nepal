@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-slate-950 text-slate-100 antialiased selection:bg-emerald-500/30 selection:text-emerald-300;
+  }
+}
+
+/* Custom animated background elements */
+.ambient-glow {
+  background: radial-gradient(circle at 50% 50%, rgba(16, 185, 129, 0.08) 0%, transparent 60%);
+}
+
+.ambient-warning {
+  background: radial-gradient(circle at 100% 0%, rgba(245, 158, 11, 0.05) 0%, transparent 50%);
+}
+
+.ambient-critical {
+  background: radial-gradient(circle at 50% 0%, rgba(239, 68, 68, 0.12) 0%, transparent 70%);
+}
+

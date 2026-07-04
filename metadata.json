@@ -1,0 +1,6 @@
+{
+  "name": "SurakshaSense",
+  "description": "Venture-backed Commercial SaaS and IoT Platform for Smart Gas Leak Detection & Automated Emergency Shutoff",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
